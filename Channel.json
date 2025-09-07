@@ -1,0 +1,976 @@
+[
+  {
+      "id": 1,
+      "nome": "Telecine Pipoca HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tcpipocapng.png",
+      "link": "https://superflixapi.life/tv/telecine-pipoca",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-pipoca",
+      "link2": "https://reidoscanais.pro/embed/?id=telecinepipoca",
+      "link3": "https://embedtv-2.icu/telecinepipoca",
+      "link5": "https://embedcanaistv.com/telecinepipoca"
+  },
+  {
+      "id": 2,
+      "nome": "Telecine Action HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tcactionpng.png",
+      "link": "https://superflixapi.life/tv/telecine-action",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-action",
+      "link2": "https://reidoscanais.pro/embed/?id=telecineaction",
+      "link3": "https://embedtv-2.icu/telecineaction",
+      "link5": "https://embedcanaistv.com/telecineaction"
+  },
+  {
+      "id": 3,
+      "nome": "Telecine Premium HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tcpremiumpng.png",
+      "link": "https://superflixapi.life/tv/telecine-premium",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-premium",
+      "link2": "https://reidoscanais.pro/embed/?id=telecinepremium",
+      "link3": "https://embedtv-2.icu/telecinepremium",
+      "link5": "https://embedcanaistv.com/telecinepremium"
+  },
+  {
+      "id": 4,
+      "nome": "Telecine Cult HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tccultpng.png",
+      "link": "https://superflixapi.life/tv/telecine-cult",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-cult",
+      "link2": "https://reidoscanais.pro/embed/?id=telecinecult",
+      "link3": "https://embedtv-2.icu/telecinecult",
+      "link5": "https://embedcanaistv.com/telecinecult"
+  },
+  {
+      "id": 5,
+      "nome": "Telecine Fun HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tcfunpng.png",
+      "link": "https://superflixapi.life/tv/telecine-fun",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-fun",
+      "link2": "https://reidoscanais.pro/embed/?id=telecinefun",
+      "link3": "https://embedtv-2.icu/telecinefun",
+      "link5": "https://embedcanaistv.com/telecinefun"
+  },
+  {
+      "id": 6,
+      "nome": "Telecine Touch HD",
+      "categoria": "Filmes",
+      "imagem": "/imagens/tctouchpng.png",
+      "link": "https://superflixapi.life/tv/telecine-touch",
+      "link4": "https://embedflix.top/tv/player.php?id=telecine-touch",
+      "link2": "https://reidoscanais.pro/embed/?id=telecinetouch",
+      "link3": "https://embedtv-2.icu/telecinetouch",
+      "link5": "https://embedcanaistv.com/telecinetouch"
+  },
+  {
+      "id": 7,
+      "nome": "SPORTV 3 HD",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://superflixapi.life/tv/sportv-3",
+      "link4": "https://embedflix.top/tv/player.php?id=sportv-3",
+      "link2": "https://reidoscanais.pro/embed/?id=sportv3",
+      "link3": "https://embedtv-2.icu/sportv3",
+      "link5": "https://embedcanaistv.com/sportv3"
+  },
+  {
+      "id": 8,
+      "nome": "SPORTV 3 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://reidoscanais.pro/embed/?id=sportvalternativo2",
+      "link4": "https://reidoscanais.pro/embed/?id=sportvalternativo2"
+  },
+  {
+      "id": 9,
+      "nome": "SPORTV 2 HD",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://superflixapi.life/tv/sportv-2",
+      "link4": "https://embedflix.top/tv/player.php?id=sportv-2",
+      "link2": "https://reidoscanais.pro/embed/?id=sportv2",
+      "link3": "https://embedtv-2.icu/sportv2",
+      "link5": "https://embedcanaistv.com/sportv2"
+  },
+  {
+      "id": 10,
+      "nome": "SPORTV 2 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://reidoscanais.pro/embed/?id=sportvalternativo2",
+      "link4": "https://reidoscanais.pro/embed/?id=sportvalternativo2"
+  },
+  {
+      "id": 11,
+      "nome": "SPORTV HD",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://superflixapi.life/tv/sportv",
+      "link4": "https://embedflix.top/tv/player.php?id=sportv",
+      "link2": "https://reidoscanais.pro/embed/?id=sportv",
+      "link3": "https://embedtv-2.icu/sportv",
+      "link5": "https://embedcanaistv.com/sportv"
+  },
+  {
+      "id": 12,
+      "nome": "SPORTV (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://reidoscanais.pro/embed/?id=sportvalternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=sportvalternativo"
+  },
+  {
+      "id": 13,
+      "nome": "SPORTV Mosaico",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://reidoscanais.pro/embed/?id=sportvmosaico",
+      "link4": "https://reidoscanais.pro/embed/?id=sportvmosaico"
+  },
+  {
+      "id": 14,
+      "nome": "SPORTV Mosaico (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/sporttv.png",
+      "link": "https://reidoscanais.pro/embed/?id=sportvmosaicoalternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=sportvmosaicoalternativo"
+  },
+  {
+      "id": 15,
+      "nome": "Prime Video 1",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Amazon_Prime_Video_logo.svg",
+      "link": "https://superflixapi.life/tv/prime-video-1",
+      "link4": "https://embedflix.top/tv/player.php?id=prime-video-1",
+      "link2": "https://reidoscanais.pro/embed/?id=primevideo",
+      "link3": "https://embedtv-2.icu/primevideo",
+      "link5": "https://embedcanaistv.com/primevideo"
+  },
+  {
+      "id": 16,
+      "nome": "Prime Video 2",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Amazon_Prime_Video_logo.svg",
+      "link": "https://superflixapi.life/tv/prime-video-2",
+      "link4": "https://embedflix.top/tv/player.php?id=prime-video-2",
+      "link2": "https://reidoscanais.pro/embed/?id=primevideo2",
+      "link3": "https://embedtv-2.icu/primevideo2",
+      "link5": "https://embedcanaistv.com/primevideo2"
+  },
+  {
+      "id": 17,
+      "nome": "Prime Video 3",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Amazon_Prime_Video_logo.svg",
+      "link": "https://superflixapi.life/tv/prime-video-3",
+      "link4": "https://embedflix.top/tv/player.php?id=prime-video-3",
+      "link2": "https://reidoscanais.pro/embed/?id=primevideo3",
+      "link3": "https://embedtv-2.icu/primevideo3",
+      "link5": "https://embedcanaistv.com/primevideo3"
+  },
+  {
+      "id": 18,
+      "nome": "Prime Video 4",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Amazon_Prime_Video_logo.svg",
+      "link": "https://superflixapi.life/tv/prime-video-4",
+      "link4": "https://embedflix.top/tv/player.php?id=prime-video-4",
+      "link2": "https://reidoscanais.pro/embed/?id=primevideo4",
+      "link3": "https://embedtv-2.icu/primevideo4",
+      "link5": "https://embedcanaistv.com/primevideo4"
+  },
+  {
+      "id": 19,
+      "nome": "Paramount+ 1",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/paramount-plus-logo-0.png",
+      "link": "https://superflixapi.life/tv/paramount-1",
+      "link4": "https://embedflix.top/tv/player.php?id=paramount-1",
+      "link2": "https://reidoscanais.pro/embed/?id=paramountplus",
+      "link3": "https://embedtv-2.icu/paramountplus",
+      "link5": "https://embedcanaistv.com/paramountplus"
+  },
+  {
+      "id": 20,
+      "nome": "Paramount+ 2",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/paramount-plus-logo-0.png",
+      "link": "https://superflixapi.life/tv/paramount-2",
+      "link4": "https://embedflix.top/tv/player.php?id=paramount-2",
+      "link2": "https://reidoscanais.pro/embed/?id=paramountplus2",
+      "link3": "https://embedtv-2.icu/paramountplus2",
+      "link5": "https://embedcanaistv.com/paramountplus2"
+  },
+  {
+      "id": 21,
+      "nome": "Paramount+ 3",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/paramount-plus-logo-0.png",
+      "link": "https://superflixapi.life/tv/paramount-3",
+      "link4": "https://embedflix.top/tv/player.php?id=paramount-3",
+      "link2": "https://reidoscanais.pro/embed/?id=paramountplus3",
+      "link3": "https://embedtv-2.icu/paramountplus3",
+      "link5": "https://embedcanaistv.com/paramountplus3"
+  },
+  {
+      "id": 22,
+      "nome": "Paramount+ 4",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/paramount-plus-logo-0.png",
+      "link": "https://superflixapi.life/tv/paramount-4",
+      "link4": "https://embedflix.top/tv/player.php?id=paramount-4",
+      "link2": "https://reidoscanais.pro/embed/?id=paramountplus4",
+      "link3": "https://embedtv-2.icu/paramountplus4",
+      "link5": "https://embedcanaistv.com/paramountplus4"
+  },
+  {
+      "id": 23,
+      "nome": "UFC Fight Pass HD",
+      "categoria": "Esportes",
+      "imagem": "/imagens/logo_ufc-fight-pass_J5LrAt.png",
+      "link": "https://superflixapi.life/tv/ufc-fight-pass",
+      "link4": "https://embedflix.top/tv/player.php?id=ufc-fight-pass",
+      "link2": "https://reidoscanais.pro/embed/?id=ufcfightpass",
+      "link3": "https://embedtv-2.icu/ufcfightpass",
+      "link5": "https://embedcanaistv.com/ufcfightpass"
+  },
+  {
+      "id": 24,
+      "nome": "GLOBO MG",
+      "categoria": "Canais abertos",
+      "imagem": "/imagens/tvglobo.png",
+      "link": "https://reidoscanais.pro/embed/?id=globomg-globominas",
+      "link4": "https://reidoscanais.pro/embed/?id=globomg-globominas",
+      "link2": "https://reidoscanais.pro/embed/?id=globomg-tvintegracaouberaba",
+      "link3": "https://embedtv-2.icu/globomg-tvintegracaouberaba",
+      "link5": "https://embedcanaistv.com/globomg-tvintegracaouberaba"
+  },
+  {
+      "id": 25,
+      "nome": "GLOBO RJ",
+      "categoria": "Canais abertos",
+      "imagem": "/imagens/tvglobo.png",
+      "link": "https://superflixapi.life/tv/globo-rj",
+      "link4": "https://embedflix.top/tv/player.php?id=globo-rj",
+      "link2": "https://reidoscanais.pro/embed/?id=globorj-globorio",
+      "link3": "https://embedtv-2.icu/globorj-globorio",
+      "link5": "https://embedcanaistv.com/globorj-globorio"
+  },
+  {
+      "id": 26,
+      "nome": "SBT",
+      "categoria": "Canais abertos",
+      "imagem": "/imagens/sbt.png",
+      "link": "https://reidoscanais.pro/embed/?id=sbt",
+      "link4": "https://reidoscanais.pro/embed/?id=sbt"
+  },
+  {
+      "id": 27,
+      "nome": "BAND",
+      "categoria": "Canais abertos",
+      "imagem": "/imagens/band.png",
+      "link": "https://reidoscanais.pro/embed/?id=band",
+      "link4": "https://reidoscanais.pro/embed/?id=band"
+  },
+  {
+      "id": 28,
+      "nome": "RECORD",
+      "categoria": "Canais abertos",
+      "imagem": "/imagens/record.png",
+      "link": "https://reidoscanais.pro/embed/?id=recordsp",
+      "link4": "https://reidoscanais.pro/embed/?id=recordsp"
+  },
+  {
+      "id": 29,
+      "nome": "GLOBO NEWS",
+      "categoria": "Notícias",
+      "imagem": "/imagens/globonews.png",
+      "link": "https://reidoscanais.pro/embed/?id=globonews",
+      "link4": "https://reidoscanais.pro/embed/?id=globonews"
+  },
+  {
+      "id": 30,
+      "nome": "BAND SPORTS",
+      "categoria": "Esportes",
+      "imagem": "/imagens/bandsports.png",
+      "link": "https://reidoscanais.pro/embed/?id=bandsports",
+      "link4": "https://reidoscanais.pro/embed/?id=bandsports"
+  },
+  {
+      "id": 31,
+      "nome": "HBO",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hbo.png",
+      "link": "https://superflixapi.life/tv/hbo",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo",
+      "link2": "https://reidoscanais.pro/embed/?id=hbo",
+      "link3": "https://embedtv-2.icu/hbo",
+      "link5": "https://embedcanaistv.com/hbo"
+  },
+  {
+      "id": 32,
+      "nome": "HBO Family",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hbofamily.png",
+      "link": "https://superflixapi.life/tv/hbo-family",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo-family",
+      "link2": "https://reidoscanais.pro/embed/?id=hbofamily",
+      "link3": "https://embedtv-2.icu/hbofamily",
+      "link5": "https://embedcanaistv.com/hbofamily"
+  },
+  {
+      "id": 33,
+      "nome": "HBO Plus",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hboplus.png",
+      "link": "https://superflixapi.life/tv/hbo-plus",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo-plus",
+      "link2": "https://reidoscanais.pro/embed/?id=hboplus",
+      "link3": "https://embedtv-2.icu/hboplus",
+      "link5": "https://embedcanaistv.com/hboplus"
+  },
+  {
+      "id": 34,
+      "nome": "HBO Signature",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hbosignature.png",
+      "link": "https://superflixapi.life/tv/hbo-signature",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo-signature",
+      "link2": "https://reidoscanais.pro/embed/?id=hbosignature",
+      "link3": "https://embedtv-2.icu/hbosignature",
+      "link5": "https://embedcanaistv.com/hbosignature"
+  },
+  {
+      "id": 35,
+      "nome": "HBO Xtreme",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hboxtreme.png",
+      "link": "https://superflixapi.life/tv/hbo-xtreme",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo-xtreme",
+      "link2": "https://reidoscanais.pro/embed/?id=hboxtreme",
+      "link3": "https://embedtv-2.icu/hboxtreme",
+      "link5": "https://embedcanaistv.com/hboxtreme"
+  },
+  {
+      "id": 36,
+      "nome": "HBO 2",
+      "categoria": "Filmes",
+      "imagem": "/imagens/hbo2.png",
+      "link": "https://superflixapi.life/tv/hbo-2",
+      "link4": "https://embedflix.top/tv/player.php?id=hbo-2",
+      "link2": "https://reidoscanais.pro/embed/?id=hbo2",
+      "link3": "https://embedtv-2.icu/hbo2",
+      "link5": "https://embedcanaistv.com/hbo2"
+  },
+  {
+      "id": 37,
+      "nome": "TNT",
+      "categoria": "Filmes",
+      "imagem": "/imagens/TNT_Logo_2016.svg.png",
+      "link": "https://superflixapi.life/tv/tnt",
+      "link4": "https://embedflix.top/tv/player.php?id=tnt",
+      "link2": "https://reidoscanais.pro/embed/?id=tnt",
+      "link3": "https://embedtv-2.icu/tnt",
+      "link5": "https://embedcanaistv.com/tnt"
+  },
+  {
+      "id": 38,
+      "nome": "TNT SPORTS",
+      "categoria": "Esportes",
+      "imagem": "/imagens/tntsports.png",
+      "link": "https://reidoscanais.pro/embed/?id=tntsports",
+      "link4": "https://reidoscanais.pro/embed/?id=tntsports"
+  },
+  {
+      "id": 39,
+      "nome": "FX ",
+      "categoria": "Filmes",
+      "imagem": "/imagens/FX_International_logo.svg.png",
+      "link": "https://superflixapi.life/tv/fx",
+      "link4": "https://embedflix.top/tv/player.php?id=fx",
+      "link2": "https://reidoscanais.pro/embed/?id=fx",
+      "link3": "https://embedtv-2.icu/fx",
+      "link5": "https://embedcanaistv.com/fx"
+  },
+  {
+      "id": 40,
+      "nome": "ANIMAL PLANET",
+      "categoria": "Documentários",
+      "imagem": "/imagens/2018_Animal_Planet_logo.svg.png",
+      "link": "https://superflixapi.life/tv/animal-planet",
+      "link4": "https://embedflix.top/tv/player.php?id=animal-planet",
+      "link2": "https://reidoscanais.pro/embed/?id=animalplanet",
+      "link3": "https://embedtv-2.icu/animalplanet",
+      "link5": "https://embedcanaistv.com/animalplanet"
+  },
+  {
+      "id": 41,
+      "nome": "Discovery Turbo",
+      "categoria": "Documentários",
+      "imagem": "/imagens/turbo.png",
+      "link": "https://superflixapi.life/tv/discovery-turbo",
+      "link4": "https://embedflix.top/tv/player.php?id=discovery-turbo",
+      "link2": "https://reidoscanais.pro/embed/?id=discoveryturbo",
+      "link3": "https://embedtv-2.icu/discoveryturbo",
+      "link5": "https://embedcanaistv.com/discoveryturbo"
+  },
+  {
+      "id": 42,
+      "nome": "Discovery World",
+      "categoria": "Documentários",
+      "imagem": "/imagens/world.png",
+      "link": "https://superflixapi.life/tv/discovery-world",
+      "link4": "https://embedflix.top/tv/player.php?id=discovery-world",
+      "link2": "https://reidoscanais.pro/embed/?id=discoveryworld",
+      "link3": "https://embedtv-2.icu/discoveryworld",
+      "link5": "https://embedcanaistv.com/discoveryworld"
+  },
+  {
+      "id": 43,
+      "nome": "Discovery H&H",
+      "categoria": "Documentários",
+      "imagem": "/imagens/H&H.webp",
+      "link": "https://reidoscanais.pro/embed/?id=discoveryheh",
+      "link4": "https://reidoscanais.pro/embed/?id=discoveryheh"
+  },
+  {
+      "id": 44,
+      "nome": "Comedy Central",
+      "categoria": "Outros",
+      "imagem": "/imagens/Comedy_Central_2018.svg.webp",
+      "link": "https://reidoscanais.pro/embed/?id=comedycentral",
+      "link4": "https://reidoscanais.pro/embed/?id=comedycentral"
+  },
+  {
+      "id": 45,
+      "nome": "MTV",
+      "categoria": "Música",
+      "imagem": "/imagens/MTV_2021_(brand_version).svg.webp",
+      "link": "https://reidoscanais.pro/embed/?id=mtv",
+      "link4": "https://reidoscanais.pro/embed/?id=mtv"
+  },
+  {
+      "id": 46,
+      "nome": "AMC",
+      "categoria": "Filmes",
+      "imagem": "/imagens/AMC_logo_2019.svg.webp",
+      "link": "https://reidoscanais.pro/embed/?id=amc",
+      "link4": "https://reidoscanais.pro/embed/?id=amc"
+  },
+  {
+      "id": 47,
+      "nome": "GNT",
+      "categoria": "Outros",
+      "imagem": "/imagens/gnt.png",
+      "link": "https://reidoscanais.pro/embed/?id=gnt",
+      "link4": "https://reidoscanais.pro/embed/?id=gnt"
+  },
+  {
+      "id": 48,
+      "nome": "Studio Universal",
+      "categoria": "Filmes",
+      "imagem": "/imagens/StudioUniversal2016.png",
+      "link": "https://reidoscanais.pro/embed/?id=studiouniversal",
+      "link4": "https://reidoscanais.pro/embed/?id=studiouniversal"
+  },
+  {
+      "id": 49,
+      "nome": "Universal TV",
+      "categoria": "Filmes",
+      "imagem": "/imagens/universaltv.png",
+      "link": "https://reidoscanais.pro/embed/?id=universaltv",
+      "link4": "https://reidoscanais.pro/embed/?id=universaltv"
+  },
+  {
+      "id": 50,
+      "nome": "Sony Channel",
+      "categoria": "Outros",
+      "imagem": "/imagens/512px-Sony_Channel_Logo.png",
+      "link": "https://reidoscanais.pro/embed/?id=sonychannel",
+      "link4": "https://reidoscanais.pro/embed/?id=sonychannel"
+  },
+  {
+      "id": 51,
+      "nome": "Sony Movies",
+      "categoria": "Filmes",
+      "imagem": "/imagens/Sony_Movies_Logo.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=sonymovies",
+      "link4": "https://reidoscanais.pro/embed/?id=sonymovies"
+  },
+  {
+      "id": 52,
+      "nome": "TLC",
+      "categoria": "Documentários",
+      "imagem": "/imagens/TLC_Logo.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=tlc",
+      "link4": "https://reidoscanais.pro/embed/?id=tlc"
+  },
+  {
+      "id": 53,
+      "nome": "Viva",
+      "categoria": "Outros",
+      "imagem": "imagens/viva.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=viva",
+      "link4": "https://reidoscanais.pro/embed/?id=viva"
+  },
+  {
+      "id": 54,
+      "nome": "Cinemax",
+      "categoria": "Filmes",
+      "imagem": "/imagens/Cinemax.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=cinemax",
+      "link4": "https://reidoscanais.pro/embed/?id=cinemax"
+  },
+  {
+      "id": 55,
+      "nome": "SPACE",
+      "categoria": "Filmes",
+      "imagem": "/imagens/SpaceLogo.svg.png",
+      "link": "https://superflixapi.life/tv/space",
+      "link4": "https://embedflix.top/tv/player.php?id=space",
+      "link2": "https://reidoscanais.pro/embed/?id=space",
+      "link3": "https://embedtv-2.icu/space",
+      "link5": "https://embedcanaistv.com/space"
+  },
+  {
+      "id": 56,
+      "nome": "National Geographic",
+      "categoria": "Documentários",
+      "imagem": "/imagens/Natgeologo.svg.webp",
+      "link": "https://superflixapi.life/tv/national-geographic-channel",
+      "link4": "https://embedflix.top/tv/player.php?id=national-geographic-channel",
+      "link2": "https://reidoscanais.pro/embed/?id=nationalgeographic",
+      "link3": "https://embedtv-2.icu/nationalgeographic",
+      "link5": "https://embedcanaistv.com/nationalgeographic"
+  },
+  {
+      "id": 57,
+      "nome": "GLOOBINHO",
+      "categoria": "Infantil",
+      "imagem": "/imagens/gloobinho.png",
+      "link": "https://superflixapi.life/tv/gloobinho",
+      "link4": "https://embedflix.top/tv/player.php?id=gloobinho",
+      "link2": "https://reidoscanais.pro/embed/?id=gloobinho",
+      "link3": "https://embedtv-2.icu/gloobinho",
+      "link5": "https://embedcanaistv.com/gloobinho"
+  },
+  {
+      "id": 58,
+      "nome": "GLOOB",
+      "categoria": "Infantil",
+      "imagem": "/imagens/gloob.png",
+      "link": "https://superflixapi.life/tv/gloob",
+      "link4": "https://embedflix.top/tv/player.php?id=gloob",
+      "link2": "https://reidoscanais.pro/embed/?id=gloob",
+      "link3": "https://embedtv-2.icu/gloob",
+      "link5": "https://embedcanaistv.com/gloob"
+  },
+  {
+      "id": 59,
+      "nome": "Boomerang",
+      "categoria": "Infantil",
+      "imagem": "imagens/Boomerang.png",
+      "link": "https://superflixapi.life/tv/boomerang",
+      "link4": "https://embedflix.top/tv/player.php?id=boomerang"
+  },
+  {
+      "id": 60,
+      "nome": "Discovery Kids",
+      "categoria": "Infantil",
+      "imagem": "/imagens/discoverykids.png",
+      "link": "https://superflixapi.life/tv/discovery-kids",
+      "link4": "https://embedflix.top/tv/player.php?id=discovery-kids",
+      "link2": "https://reidoscanais.pro/embed/?id=discoverykids",
+      "link3": "https://embedtv-2.icu/discoverykids",
+      "link5": "https://embedcanaistv.com/discoverykids"
+  },
+  {
+      "id": 61,
+      "nome": "Cartoon Network",
+      "categoria": "Infantil",
+      "imagem": "/imagens/Cartoon_Network_2010_logo.svg.webp",
+      "link": "https://superflixapi.life/tv/cartoon-network",
+      "link4": "https://embedflix.top/tv/player.php?id=cartoon-network",
+      "link2": "https://reidoscanais.pro/embed/?id=cartoonnetwork",
+      "link3": "https://embedtv-2.icu/cartoonnetwork",
+      "link5": "https://embedcanaistv.com/cartoonnetwork"
+  },
+  {
+      "id": 62,
+      "nome": "CNN Brasil",
+      "categoria": "Notícias",
+      "imagem": "/imagens/CNN_Brasil.svg.png",
+      "link": "https://superflixapi.life/tv/cnn-brasil",
+      "link4": "https://embedflix.top/tv/player.php?id=cnn-brasil",
+      "link2": "https://reidoscanais.pro/embed/?id=cnnbrasil",
+      "link3": "https://embedtv-2.icu/cnnbrasil",
+      "link5": "https://embedcanaistv.com/cnnbrasil"
+  },
+  {
+      "id": 63,
+      "nome": "H2",
+      "categoria": "Documentários",
+      "imagem": "/imagens/History2_logo_(2022).svg.webp",
+      "link": "https://superflixapi.life/tv/h2",
+      "link4": "https://embedflix.top/tv/player.php?id=h2",
+      "link2": "https://reidoscanais.pro/embed/?id=history2",
+      "link3": "https://embedtv-2.icu/history2",
+      "link5": "https://embedcanaistv.com/history2"
+  },
+  {
+      "id": 64,
+      "nome": "History Channel",
+      "categoria": "Documentários",
+      "imagem": "/imagens/History_(2021).svg.png",
+      "link": "https://superflixapi.life/tv/history-channel",
+      "link4": "https://embedflix.top/tv/player.php?id=history-channel",
+      "link2": "https://reidoscanais.pro/embed/?id=history",
+      "link3": "https://embedtv-2.icu/history",
+      "link5": "https://embedcanaistv.com/history"
+  },
+  {
+      "id": 65,
+      "nome": "Syfy",
+      "categoria": "Filmes",
+      "imagem": "imagens/syfy.png",
+      "link": "https://superflixapi.life/tv/syfy",
+      "link4": "https://embedflix.top/tv/player.php?id=syfy",
+      "link2": "https://reidoscanais.pro/embed/?id=syfy",
+      "link3": "https://embedtv-2.icu/syfy",
+      "link5": "https://embedcanaistv.com/syfy"
+  },
+  {
+      "id": 66,
+      "nome": "Warner",
+      "categoria": "Outros",
+      "imagem": "/imagens/Warner2018LA.png",
+      "link": "https://superflixapi.life/tv/warner-tv",
+      "link4": "https://embedflix.top/tv/player.php?id=warner-tv",
+      "link2": "https://reidoscanais.pro/embed/?id=warnertv",
+      "link3": "https://embedtv-2.icu/warnertv",
+      "link5": "https://embedcanaistv.com/warnertv"
+  },
+  {
+      "id": 67,
+      "nome": "Megapix",
+      "categoria": "Filmes",
+      "imagem": "/imagens/megapix.png",
+      "link": "https://superflixapi.life/tv/megapix",
+      "link4": "https://embedflix.top/tv/player.php?id=megapix",
+      "link2": "https://reidoscanais.pro/embed/?id=megapix",
+      "link3": "https://embedtv-2.icu/megapix",
+      "link5": "https://embedcanaistv.com/megapix"
+  },
+  {
+      "id": 68,
+      "nome": "Star Channel",
+      "categoria": "Filmes",
+      "imagem": "/imagens/Star_Channel_2020.svg.png",
+      "link": "https://superflixapi.life/tv/star-channel",
+      "link4": "https://embedflix.top/tv/player.php?id=star-channel",
+      "link2": "https://reidoscanais.pro/embed/?id=starchannel",
+      "link3": "https://embedtv-2.icu/starchannel",
+      "link5": "https://embedcanaistv.com/starchannel"
+  },
+  {
+      "id": 69,
+      "nome": "Combate",
+      "categoria": "Esportes",
+      "imagem": "/imagens/combate.png",
+      "link": "https://superflixapi.life/tv/combate",
+      "link4": "https://embedflix.top/tv/player.php?id=combate",
+      "link2": "https://reidoscanais.pro/embed/?id=combate",
+      "link3": "https://embedtv-2.icu/combate",
+      "link5": "https://embedcanaistv.com/combate"
+  },
+  {
+      "id": 70,
+      "nome": "Premiere 2",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-2",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-2",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere2",
+      "link3": "https://embedtv-2.icu/premiere2",
+      "link5": "https://embedcanaistv.com/premiere2"
+  },
+  {
+      "id": 71,
+      "nome": "Premiere 3",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-3",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-3",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere3",
+      "link3": "https://embedtv-2.icu/premiere3",
+      "link5": "https://embedcanaistv.com/premiere3"
+  },
+  {
+      "id": 72,
+      "nome": "Premiere 4",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-4",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-4",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere4",
+      "link3": "https://embedtv-2.icu/premiere4",
+      "link5": "https://embedcanaistv.com/premiere4"
+  },
+  {
+      "id": 73,
+      "nome": "Premiere 5",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-5",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-5",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere5",
+      "link3": "https://embedtv-2.icu/premiere5",
+      "link5": "https://embedcanaistv.com/premiere5"
+  },
+  {
+      "id": 74,
+      "nome": "Premiere 6",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-6",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-6",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere6",
+      "link3": "https://embedtv-2.icu/premiere6",
+      "link5": "https://embedcanaistv.com/premiere6"
+  },
+  {
+      "id": 75,
+      "nome": "Premiere 7",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-7",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-7",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere7",
+      "link3": "https://embedtv-2.icu/premiere7",
+      "link5": "https://embedcanaistv.com/premiere7"
+  },
+  {
+      "id": 76,
+      "nome": "Premiere 8",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-8",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-8",
+      "link2": "https://reidoscanais.pro/embed/?id=premiere8",
+      "link3": "https://embedtv-2.icu/premiere8",
+      "link5": "https://embedcanaistv.com/premiere8"
+  },
+  {
+      "id": 77,
+      "nome": "Premiere Clubes",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://superflixapi.life/tv/premiere-clubes",
+      "link4": "https://embedflix.top/tv/player.php?id=premiere-clubes",
+      "link2": "https://reidoscanais.pro/embed/?id=premiereclubes",
+      "link3": "https://embedtv-2.icu/premiereclubes",
+      "link5": "https://embedcanaistv.com/premiereclubes"
+  },
+  {
+      "id": 78,
+      "nome": "Premiere 2 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere2alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere2alternativo"
+  },
+  {
+      "id": 79,
+      "nome": "Premiere 3 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere3alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere3alternativo"
+  },
+  {
+      "id": 80,
+      "nome": "Premiere 4 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere4alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere4alternativo"
+  },
+  {
+      "id": 81,
+      "nome": "Premiere 5 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere5alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere5alternativo"
+  },
+  {
+      "id": 82,
+      "nome": "Premiere 6 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere6alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere6alternativo"
+  },
+  {
+      "id": 83,
+      "nome": "Premiere 7 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere7alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere7alternativo"
+  },
+  {
+      "id": 84,
+      "nome": "Premiere 8 (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiere8alternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiere8alternativo"
+  },
+  {
+      "id": 85,
+      "nome": "Premiere Clubes (Alternativo)",
+      "categoria": "Esportes",
+      "imagem": "/imagens/premiere.png",
+      "link": "https://reidoscanais.pro/embed/?id=premiereclubesalternativo",
+      "link4": "https://reidoscanais.pro/embed/?id=premiereclubesalternativo"
+  },
+  {
+      "id": 86,
+      "nome": "ESPN",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://superflixapi.life/tv/espn",
+      "link4": "https://embedflix.top/tv/player.php?id=espn",
+      "link2": "https://reidoscanais.pro/embed/?id=espn",
+      "link3": "https://embedtv-2.icu/espn",
+      "link5": "https://embedcanaistv.com/espn"
+  },
+  {
+      "id": 87,
+      "nome": "ESPN 2",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://superflixapi.life/tv/espn-2",
+      "link4": "https://embedflix.top/tv/player.php?id=espn-2",
+      "link2": "https://reidoscanais.pro/embed/?id=espn2",
+      "link3": "https://embedtv-2.icu/espn2",
+      "link5": "https://embedcanaistv.com/espn2"
+  },
+  {
+      "id": 88,
+      "nome": "ESPN 3",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://superflixapi.life/tv/espn-3",
+      "link4": "https://embedflix.top/tv/player.php?id=espn-3",
+      "link2": "https://reidoscanais.pro/embed/?id=espn3",
+      "link3": "https://embedtv-2.icu/espn3",
+      "link5": "https://embedcanaistv.com/espn3"
+  },
+  {
+      "id": 89,
+      "nome": "ESPN 4",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://superflixapi.life/tv/espn-4",
+      "link4": "https://embedflix.top/tv/player.php?id=espn-4",
+      "link2": "https://reidoscanais.pro/embed/?id=espn4",
+      "link3": "https://embedtv-2.icu/espn4",
+      "link5": "https://embedcanaistv.com/espn4"
+  },
+  {
+      "id": 90,
+      "nome": "ESPN 5",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=espn5",
+      "link4": "https://reidoscanais.pro/embed/?id=espn5"
+  },
+  {
+      "id": 91,
+      "nome": "ESPN 6",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://reidoscanais.pro/embed/?id=espn6",
+      "link4": "https://reidoscanais.pro/embed/?id=espn6"
+  },
+  {
+      "id": 92,
+      "nome": "ESPN EXTRA",
+      "categoria": "Esportes",
+      "imagem": "/imagens/ESPN_wordmark.svg.png",
+      "link": "https://superflixapi.life/tv/espn-extra",
+      "link4": "https://embedflix.top/tv/player.php?id=espn-extra"
+  },
+  {
+      "id": 93,
+      "nome": "Star+ 1",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Star_Channel_2020.svg.png",
+      "link": "https://superflixapi.life/tv/star-1",
+      "link4": "https://embedflix.top/tv/player.php?id=star-1"
+  },
+  {
+      "id": 94,
+      "nome": "Star+ 2",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Star_Channel_2020.svg.png",
+      "link": "https://superflixapi.life/tv/star-2",
+      "link4": "https://embedflix.top/tv/player.php?id=star-2"
+  },
+  {
+      "id": 95,
+      "nome": "Star+ 3",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Star_Channel_2020.svg.png",
+      "link": "https://superflixapi.life/tv/star-3",
+      "link4": "https://embedflix.top/tv/player.php?id=star-3"
+  },
+  {
+      "id": 96,
+      "nome": "Star+ 4",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Star_Channel_2020.svg.png",
+      "link": "https://superflixapi.life/tv/star-4",
+      "link4": "https://embedflix.top/tv/player.php?id=star-4"
+  },
+  {
+      "id": 97,
+      "nome": "Max",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Max_logo.svg",
+      "link": "https://reidoscanais.pro/embed/?id=max",
+      "link4": "https://reidoscanais.pro/embed/?id=max"
+  },
+  {
+      "id": 98,
+      "nome": "Max 2",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Max_logo.svg",
+      "link": "https://reidoscanais.pro/embed/?id=max2",
+      "link4": "https://reidoscanais.pro/embed/?id=max2"
+  },
+  {
+      "id": 99,
+      "nome": "Max 3",
+      "categoria": "Premium / Streaming",
+      "imagem": "/imagens/Max_logo.svg",
+      "link": "https://reidoscanais.pro/embed/?id=max3",
+      "link4": "https://reidoscanais.pro/embed/?id=max3"
+  },
+  {
+      "id": 100,
+      "nome": "Multishow",
+      "categoria": "Música",
+      "imagem": "/imagens/multishow.png",
+      "link": "https://superflixapi.life/tv/multishow",
+      "link4": "https://embedflix.top/tv/player.php?id=multishow",
+      "link2": "https://reidoscanais.pro/embed/?id=multishow",
+      "link3": "https://embedtv-2.icu/multishow",
+      "link5": "https://embedcanaistv.com/multishow"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "cli": {
+    "version": ">= 16.18.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "node": "20.19.5"
+    },
+    "preview": {
+      "node": "20.19.5"
+    },
+    "production": {
+      "node": "20.19.5"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
